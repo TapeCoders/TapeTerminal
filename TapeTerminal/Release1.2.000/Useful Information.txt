@@ -1,3 +1,0 @@
-TapeTerminal runs off of .CMD files, so any other ones won't work unless you modify the code. You are completely allowed to modify the code yourself.
-
-*CMD stands for COMMAND*
